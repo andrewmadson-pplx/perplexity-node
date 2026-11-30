@@ -6,7 +6,7 @@ it('matches published streaming responses API contract', async () => {
   const { candidate, published } = createClients();
   const request = {
     input: 'Reply with only the word pong.',
-    max_output_tokens: 16,
+    max_output_tokens: 128,
     preset: 'pro-search',
     stream: true as const,
   };
